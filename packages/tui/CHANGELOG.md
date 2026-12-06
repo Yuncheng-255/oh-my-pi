@@ -4,7 +4,7 @@
 
 ### Fixed
 
-- Fixed old terminal frames, with the transcript rows they rendered, staying in memory after later frames replaced them
+- Fixed old terminal frames, with the transcript rows they rendered, staying in memory after later frames replaced them ([#22011](https://github.com/can1357/oh-my-pi/pull/22011) by [@H4vC](https://github.com/H4vC))
 
 - Fixed Tern native resume showing a blank transcript when rendered text contained a lone UTF-16 surrogate; such characters are now sent as U+FFFD ([#21891](https://github.com/can1357/oh-my-pi/issues/21891))
 
