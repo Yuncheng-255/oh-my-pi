@@ -307,6 +307,8 @@ export class ToolCall {
 		this.closeShellInspector();
 		// A block still listed somewhere may be drawn once more: it reads `state` unguarded.
 		untrack(this.state);
+		// Whatever still holds the call (an unfolded job thread) must not hold its run.
+		this.#shellRun = undefined;
 		this.#scope.dispose();
 	}
 
